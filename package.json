@@ -31,6 +31,6 @@
     "inline-source": "^8.0.3",
     "postcss": "^8.5.25",
     "tailwindcss": "^4.1.15",
-    "terser": "^5.44.0"
+    "terser": "^5.51.4"
   }
 }
